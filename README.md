@@ -28,3 +28,4 @@ Lisp
 ;; Run this:
 (lisp-consciousness "LISP" 4)
 # OUTPUT
+https://i.supaimg.com/95de73b6-a967-4c0d-bb50-3e2bb22865d7.png
